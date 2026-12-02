@@ -83,7 +83,7 @@ public class TunerConstants {
     // This is NOT the desired max robot speed - see MaxSpeed in RobotContainer instead;
     // This needs to be tuned to your individual robot
     // Updated to 1/1 by BJB
-    public static final LinearVelocity kSpeedAt12Volts = MetersPerSecond.of(1.1);
+    public static final LinearVelocity kSpeedAt12Volts = MetersPerSecond.of(4.8);
     
     // Every 1 rotation of the azimuth results in kCoupleRatio drive motor turns;
     // This may need to be tuned to your individual robot
