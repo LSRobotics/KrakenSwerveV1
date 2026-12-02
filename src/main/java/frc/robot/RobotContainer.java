@@ -12,8 +12,6 @@ import com.ctre.phoenix6.swerve.SwerveRequest;
 import edu.wpi.first.math.geometry.Translation2d;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 
-import frc.robot.subsystems.ShooterSubsystem;
-
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj.smartdashboard.SendableChooser;
@@ -112,6 +110,10 @@ public class RobotContainer {
 
     private void configureBindings() {
         configureSwerveBindings();
+    }
+
+    public void periodic(){
+        SmartDashboard.putString("Front Selected", frontSelected ? "Front" : "Back");
     }
 
     public Command getAutonomousCommand() {
