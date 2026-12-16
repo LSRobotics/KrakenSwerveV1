@@ -3,25 +3,25 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.201040100313524,
-        "y": 3.7344466945636827
+        "x": 6.793601735586943,
+        "y": 5.574344822129205
       },
       "prevControl": null,
       "nextControl": {
-        "x": 2.201040100313524,
-        "y": 3.7344466945636823
+        "x": 6.793601735586943,
+        "y": 6.995256247377826
       },
       "isLocked": false,
       "linkedName": "Path 1"
     },
     {
       "anchor": {
-        "x": 4.113846419301115,
-        "y": 3.7344466945636827
+        "x": 1.4560754843325072,
+        "y": 5.446827130119714
       },
       "prevControl": {
-        "x": 3.1138464193011153,
-        "y": 3.7344466945636827
+        "x": 2.111893183629709,
+        "y": 7.869659914808718
       },
       "nextControl": null,
       "isLocked": false,
@@ -31,7 +31,14 @@
   "rotationTargets": [],
   "constraintZones": [],
   "pointTowardsZones": [],
-  "eventMarkers": [],
+  "eventMarkers": [
+    {
+      "name": "Spin Shooter",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
   "globalConstraints": {
     "maxVelocity": 1.0,
     "maxAcceleration": 2.0,

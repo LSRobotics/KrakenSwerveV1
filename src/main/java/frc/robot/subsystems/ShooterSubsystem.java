@@ -82,13 +82,6 @@ public class ShooterSubsystem extends SubsystemBase {
       return m_leftEncoder.getVelocity();
     }
 
-    @Override
-    public void periodic() {
-        SmartDashboard.putNumber("Shooter 1 RPM", m_leftMotor.getAbsoluteEncoder().getVelocity());
-        SmartDashboard.putNumber("Shooter 2 RPM", m_rightMotor.getAbsoluteEncoder().getVelocity());
-        SmartDashboard.putNumber("Shooter Speed", m_shooterSpeed);
-    }
-
     /*---------------------------------------------------------------------- */
     /*     Spin up the shooter                                               */
     /*---------------------------------------------------------------------- */
@@ -127,4 +120,10 @@ public class ShooterSubsystem extends SubsystemBase {
       return runEnd(() -> setIndexSpeed(ShooterConstants.kIndexSpeed), this::stopIndexer)
           .withName("IndexSpin");
     }
+
+    @Override
+    public void periodic() {
+      SmartDashboard.putNumber("Test Number", 123);
+      SmartDashboard.putNumber("Shooter Speed", m_shooterSpeed);
+   }
 }
